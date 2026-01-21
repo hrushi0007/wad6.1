@@ -1,0 +1,45 @@
+<html>
+<head>
+<title>Date and Factorial</title>
+
+<script>
+function showDate()
+{
+    var d = new Date();
+    document.myform.datebox.value = d.toLocaleDateString();
+}
+
+function factorial()
+{
+    var n = prompt("Enter a number to calculate factorial:");
+    n = Number(n);
+
+    var fact = 1;
+    var i;
+
+    for(i = 1; i <= n; i++)
+    {
+        fact = fact * i;
+    }
+
+    alert("Factorial of " + n + " is " + fact);
+}
+</script>
+</head>
+
+<body>
+
+<h3>Date and Factorial</h3>
+
+<form name="myform">
+
+<input type="button" value="Display Date" onclick="showDate()">
+
+<input type="text" name="datebox">
+
+<input type="button" value="Calculate Factorial" onclick="factorial()">
+
+</form>
+
+</body>
+</html>
